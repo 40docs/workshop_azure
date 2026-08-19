@@ -52,7 +52,7 @@ We are now ready to deploy the HA FortiGates using a template. For additional in
 
 12. Click Next.
 
-    > ![](images/image24.png)
+    > ![](images/azlab_gen1_hardware_selection_firewall.png)
 
 
 13. Ensure FortiGate Image Version is set to 7.4.8.

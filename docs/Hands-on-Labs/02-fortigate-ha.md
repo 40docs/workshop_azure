@@ -72,7 +72,7 @@ Need to replicate the diagram below.
 
 ![active/passive design](images/image26.png)
 
-> ![](images/image27.png)
+> ![](images/azlab_gen1_d8x_v3_7.4.11)
 
 ## Licensing Configuration
 

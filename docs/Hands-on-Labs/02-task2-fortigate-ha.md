@@ -92,10 +92,10 @@ Your Quest Map
 
 12. Click Next.
 
-     ![](images/image24.png)
+     ![](images/azlab_gen1_hardware_selection_firewall.png)
     
 13. Ensure FortiGate Image is set to 7.4.12. FortiGate image versions in these drop downs may change over time. If 7.4.12 is not available choose the latest version of 7.4.x.
-     ![](images/image27.png) 
+     ![](images/azlab_gen1_d8x_v3_7.4.11.png) 
 14. Leave the Size as 2x Standard D8 v4
   
 15. Ensure Virtual Machine Security Type is set to Trusted Launch Virtual Machine.
